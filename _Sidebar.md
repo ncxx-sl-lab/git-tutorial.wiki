@@ -1,2 +1,7 @@
 [**1. Gitのインストール！**](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81)  
-[1-1. Macの場合](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#mac%E3%81%AE%E5%A0%B4%E5%90%88)
+[1-1. Macの場合](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#mac%E3%81%AE%E5%A0%B4%E5%90%88)    
+[1-2. Windowsの場合](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#windows%E3%81%AE%E5%A0%B4%E5%90%88)  
+[1-3. インストーラの設定（msysGit）](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A9%E3%81%AE%E8%A8%AD%E5%AE%9Amsysgit)  
+[1-4. Gitのバージョンをチェック](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#git-%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF)  
+[1-5. ユーザー名とメールアドレスを設定する](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%90%8D%E3%81%A8%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)  
+[1-6. 便利な設定をしておく](https://github.com/ncxx-sl-lab/git-tutorial/wiki/1.-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%81#%E4%BE%BF%E5%88%A9%E3%81%AA%E8%A8%AD%E5%AE%9A%E3%82%92%E3%81%97%E3%81%A6%E3%81%8A%E3%81%8F)
